@@ -1,3 +1,4 @@
 print("Hello Guys")
 print("Hello Everyone !!")
-print("My life my rules !!")
+print("PYTHON !!")
+print("PANDAS !!")
