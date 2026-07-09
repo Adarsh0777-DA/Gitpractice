@@ -1,3 +1,3 @@
 print("Hello Guys")
 print("Hello Everyone !!")
-print("My life my rules !!")
+print("Python is a high-level language !!")
